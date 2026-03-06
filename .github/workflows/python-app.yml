@@ -2,7 +2,7 @@ name: Python Application CI
 
 on:
   push:
-    branches: [ "main" ]
+    branches: ["main"]
 
 jobs:
   build-and-test:
@@ -24,7 +24,7 @@ jobs:
         run: poetry install --no-root --no-interaction
 
       - name: Run tests
-        run: poetry run pytest -vv
+        run: PYTHONPATH=. poetry run pytest -vv
 
       - name: Build Docker image
         run: docker build -t fastapi-app:latest .
