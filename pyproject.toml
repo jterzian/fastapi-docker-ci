@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "fastapi-docker-ci"
+version = "0.1.0"
+description = "FastAPI com CI/CD e Docker"
+authors = ["Joao Terzian"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.9"
+fastapi = "^0.110.0"
+uvicorn = "^0.29.0"
+httpx = "^0.27.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
